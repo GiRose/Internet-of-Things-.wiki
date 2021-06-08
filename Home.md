@@ -1,1 +1,2 @@
-Welcome to the Internet-of-Things- wiki!
+Welcome to the Internet of Things wiki!
+# 
